@@ -234,7 +234,6 @@ a {
 
 .home-section + .home-section {
     padding-top: 1.6rem;
-    border-top: 1px solid var(--line);
 }
 
 .section-heading,
