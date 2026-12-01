@@ -10,16 +10,10 @@
     <link rel="icon" type="image/png" sizes="194x194" href="{{ '/assets/logos/favicon.png' | relative_url }}">
     <link rel="stylesheet" href="https://fonts.loli.net/css2?family=Spectral:wght@400;500;600&amp;display=swap">
     <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-    {% if page.url == '/blog/' %}
-    <script src="{{ '/assets/writing-gallery.js' | relative_url }}" defer></script>
-    {% endif %}
 </head>
 <body class="writing-page">
     <header class="site-header" lang="en">
         <a class="home-link" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-        {% unless page.url == '/blog/' %}
-        <a class="post-link" href="{{ '/blog/' | relative_url }}">[Notes]</a>
-        {% endunless %}
     </header>
     <main>
         {{ content }}
