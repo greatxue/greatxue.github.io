@@ -181,10 +181,9 @@ a {
     .home-page .profile-portrait { width: 100%; aspect-ratio: 4 / 5; }
     .home-page .profile-caption { margin-top: 0.6rem; }
     .home-page .intro-profile .profile-links {
-        justify-content: space-between;
+        justify-content: center;
         margin-block: 0.35rem 0.9rem;
     }
-    .home-page .intro-profile .profile-link-group { display: contents; }
 }
 
 .profile-links {
