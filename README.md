@@ -54,7 +54,7 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 
 `assets/logos/oxford-crest.svg` 为 [Wikimedia Commons 的牛津大学盾徽](https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_University_of_Oxford.svg)，原作者 ChevronTango，当前版本由 Jonas Magnus Lystad 修订，采用 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 许可。原始 SVG 未经修改，画布透明。
 
-页首 Google Scholar、GitHub、X、Threads 和小红书标志取自 [Simple Icons 16.34.0](https://github.com/simple-icons/simple-icons/tree/16.34.0/icons)，采用 [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/16.34.0/LICENSE.md) 许可，SVG 路径保持不变。Email 使用 [Bootstrap Icons 1.13.1 的 envelope-fill](https://github.com/twbs/icons/blob/v1.13.1/icons/envelope-fill.svg)，完整 MIT 许可位于 `assets/licenses/bootstrap-icons.txt`。
+页首 Google Scholar、GitHub、X 和小红书标志取自 [Simple Icons 16.34.0](https://github.com/simple-icons/simple-icons/tree/16.34.0/icons)，采用 [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/16.34.0/LICENSE.md) 许可，SVG 路径保持不变。Email 使用 [Bootstrap Icons 1.13.1 的 envelope-fill](https://github.com/twbs/icons/blob/v1.13.1/icons/envelope-fill.svg)，完整 MIT 许可位于 `assets/licenses/bootstrap-icons.txt`。
 
 小红书使用上述 Simple Icons 原始字标路径，等比例缩放后镂空于圆角方形中，颜色继承页面链接主题色。这是为本站适配的单色版本，圆角背景和 SVG mask 为本站添加。
 

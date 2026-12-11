@@ -184,6 +184,7 @@ a {
         justify-content: space-between;
         margin-block: 0.35rem 0.9rem;
     }
+    .home-page .intro-profile .profile-link-group { display: contents; }
 }
 
 .profile-links {
