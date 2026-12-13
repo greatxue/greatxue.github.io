@@ -88,14 +88,14 @@
       width: 450
       height: 800
 
-- title: "Rhode Island"
+- title: "Providence, RI"
   photos:
-    - src: "/assets/photography/rhode-island-01.jpg"
+    - src: "/assets/photography/providence-01.jpg"
       alt: "A curved walkway and green lawn in front of a stone university hall in Providence, Rhode Island."
       width: 800
       height: 600
-    - src: "/assets/photography/rhode-island-02.jpg"
-      alt: "A red-and-white Brown University shuttle bus beside a brick building in Rhode Island."
+    - src: "/assets/photography/providence-02.jpg"
+      alt: "A red-and-white Brown University shuttle bus beside a brick building in Providence, Rhode Island."
       width: 600
       height: 800
 
