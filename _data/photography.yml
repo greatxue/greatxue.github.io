@@ -19,3 +19,171 @@
       alt: "A green steam locomotive at a platform on the Isle of Man."
       width: 600
       height: 800
+
+- title: "London, UK"
+  photos:
+    - src: "/assets/photography/london-01.jpg"
+      alt: "Illuminated angel lights suspended over Regent Street at night in London."
+      width: 800
+      height: 600
+    - src: "/assets/photography/london-02.jpg"
+      alt: "A vintage red double-decker bus passing a stone corner building in London."
+      width: 600
+      height: 800
+    - src: "/assets/photography/london-03.jpg"
+      alt: "A curved historic stone facade beside an Underground entrance in the City of London."
+      width: 600
+      height: 800
+    - src: "/assets/photography/london-04.jpg"
+      alt: "An illuminated Chinatown gate decorated with red lanterns at night in London."
+      width: 600
+      height: 800
+    - src: "/assets/photography/london-05.jpg"
+      alt: "A ribbon-cutting ceremony outside a camera store on a London street."
+      width: 800
+      height: 600
+
+- title: "Belfast, UK"
+  photos:
+    - src: "/assets/photography/belfast-01.jpg"
+      alt: "The stone colonnade of the Belfast Cenotaph in front of Belfast City Hall under a blue sky."
+      width: 800
+      height: 600
+    - src: "/assets/photography/belfast-02.jpg"
+      alt: "A purple Glider bus passing historic buildings in central Belfast."
+      width: 800
+      height: 600
+    - src: "/assets/photography/belfast-03.jpg"
+      alt: "The Titanic Memorial sculpture on a sunlit lawn in front of Belfast City Hall."
+      width: 663
+      height: 800
+
+- title: "Bournemouth, UK"
+  photos:
+    - src: "/assets/photography/bournemouth-01.jpg"
+      alt: "White chalk sea stacks and a coastal arch at Old Harry Rocks across the bay from Bournemouth."
+      width: 800
+      height: 600
+    - src: "/assets/photography/bournemouth-02.jpg"
+      alt: "Grassy headlands and white chalk cliffs overlooking clear coastal water near Bournemouth."
+      width: 800
+      height: 600
+    - src: "/assets/photography/bournemouth-03.jpg"
+      alt: "A stone house with a slate roof behind hedges along a coastal gravel path near Bournemouth."
+      width: 600
+      height: 800
+
+- title: "New Haven, CT"
+  photos:
+    - src: "/assets/photography/new-haven-01.jpg"
+      alt: "A neoclassical colonnade, domed rotunda, and flag at Yale's Hewitt Quadrangle in New Haven."
+      width: 800
+      height: 447
+    - src: "/assets/photography/new-haven-02.jpg"
+      alt: "A rain-slicked brick alley leading toward a gothic stone church tower in New Haven."
+      width: 450
+      height: 800
+    - src: "/assets/photography/new-haven-03.jpg"
+      alt: "Handwritten English and Chinese menu boards beside a street food cart in New Haven."
+      width: 450
+      height: 800
+
+- title: "Rhode Island"
+  photos:
+    - src: "/assets/photography/rhode-island-01.jpg"
+      alt: "A curved walkway and green lawn in front of a stone university hall in Providence, Rhode Island."
+      width: 800
+      height: 600
+    - src: "/assets/photography/rhode-island-02.jpg"
+      alt: "A red-and-white Brown University shuttle bus beside a brick building in Rhode Island."
+      width: 600
+      height: 800
+
+- title: "Los Angeles, CA"
+  photos:
+    - src: "/assets/photography/los-angeles-01.jpg"
+      alt: "Two cyclists riding down a palm-lined street toward the beach in Los Angeles."
+      width: 800
+      height: 601
+    - src: "/assets/photography/los-angeles-02.jpg"
+      alt: "The arched Beverly Hills sign behind a reflecting pool and trees in Los Angeles."
+      width: 800
+      height: 533
+    - src: "/assets/photography/los-angeles-03.jpg"
+      alt: "Beverly Hills City Hall tower and palm trees above a sunlit intersection in Los Angeles."
+      width: 800
+      height: 518
+    - src: "/assets/photography/los-angeles-04.jpg"
+      alt: "Tall palm trees lining a busy Los Angeles street under a pastel twilight sky."
+      width: 800
+      height: 760
+    - src: "/assets/photography/los-angeles-05.jpg"
+      alt: "A bilingual Welcome to Japanese Village Plaza sign in Little Tokyo, Los Angeles."
+      width: 800
+      height: 533
+    - src: "/assets/photography/los-angeles-06.jpg"
+      alt: "Korean and English business signs along a sunlit street corner in Los Angeles."
+      width: 800
+      height: 533
+    - src: "/assets/photography/los-angeles-07.jpg"
+      alt: "A bilingual Hill Street sign in Chinatown, Los Angeles."
+      width: 782
+      height: 800
+    - src: "/assets/photography/los-angeles-08.jpg"
+      alt: "Freeway overpass signs for Los Angeles seen through a car windshield."
+      width: 800
+      height: 600
+
+- title: "San Diego, CA"
+  photos:
+    - src: "/assets/photography/san-diego-01.jpg"
+      alt: "Silhouetted palm trees and a pedestrian crossing sign at dusk in San Diego."
+      width: 800
+      height: 534
+    - src: "/assets/photography/san-diego-02.jpg"
+      alt: "The USS Midway aircraft carrier museum with hull number 41 under a blue sky in San Diego."
+      width: 800
+      height: 533
+    - src: "/assets/photography/san-diego-03.jpg"
+      alt: "A naval ceremony on the flight deck of the USS Midway overlooking San Diego Bay."
+      width: 800
+      height: 533
+    - src: "/assets/photography/san-diego-04.jpg"
+      alt: "The tilted Fallen Star cottage atop Jacobs Hall at UC San Diego under a clear blue sky."
+      width: 800
+      height: 534
+    - src: "/assets/photography/san-diego-05.jpg"
+      alt: "A UC San Diego campus banner hanging from a lamppost among eucalyptus trees."
+      width: 534
+      height: 800
+
+- title: "Hong Kong"
+  photos:
+    - src: "/assets/photography/hong-kong-01.jpg"
+      alt: "Pedestrians walking past a pharmacy sign and a double-decker bus on a busy Hong Kong street."
+      width: 800
+      height: 534
+    - src: "/assets/photography/hong-kong-02.jpg"
+      alt: "The illuminated skyline of Hong Kong and Victoria Harbour at night seen from the hillside."
+      width: 800
+      height: 450
+    - src: "/assets/photography/hong-kong-03.jpg"
+      alt: "A highway bridge crossing misty water toward mountains and high-rises in Hong Kong."
+      width: 800
+      height: 593
+    - src: "/assets/photography/hong-kong-04.jpg"
+      alt: "Bilingual wayfinding signs for Hong Kong West Kowloon, Austin, and Kowloon stations among tree branches."
+      width: 800
+      height: 534
+    - src: "/assets/photography/hong-kong-05.jpg"
+      alt: "Yellow bilingual road signs for the Airport Express and Lantau seen along an overpass in Hong Kong."
+      width: 800
+      height: 534
+    - src: "/assets/photography/hong-kong-06.jpg"
+      alt: "Traffic passing across yellow box markings beneath a footbridge in Hong Kong."
+      width: 800
+      height: 534
+    - src: "/assets/photography/hong-kong-07.jpg"
+      alt: "The Civil Aid Service emblem mounted on a modern building facade in Hong Kong."
+      width: 800
+      height: 777
