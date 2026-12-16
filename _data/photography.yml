@@ -76,13 +76,13 @@
 - title: "Edinburgh, UK"
   photos:
     - src: "/assets/photography/edinburgh-01.jpg"
+      alt: "The Edinburgh skyline with the Balmoral Hotel clock tower flying the Scottish flag, Edinburgh Castle on the hilltop behind it, and gothic spires over the Old Town."
+      width: 800
+      height: 533
+    - src: "/assets/photography/edinburgh-02.jpg"
       alt: "Waverley Bridge with a black cab, a double-decker bus, and pedestrians looking toward Old Town stone facades and the crown spire of St Giles' Cathedral in Edinburgh."
       width: 534
       height: 800
-    - src: "/assets/photography/edinburgh-02.jpg"
-      alt: "The neoclassical Scottish National Gallery on The Mound with Ramsay Garden and Edinburgh Castle rising on the hill behind it."
-      width: 800
-      height: 533
     - src: "/assets/photography/edinburgh-03.jpg"
       alt: "The stone tower of the Nelson Monument rising above autumn trees on Calton Hill under a pale blue sky in Edinburgh."
       width: 533
