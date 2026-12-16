@@ -27,12 +27,12 @@
       width: 800
       height: 600
     - src: "/assets/photography/london-02.jpg"
-      alt: "A vintage red double-decker bus passing a stone corner building in London."
-      width: 600
-      height: 800
+      alt: "Tower Bridge spanning the River Thames with river cruise boats and an airplane flying overhead in London."
+      width: 800
+      height: 533
     - src: "/assets/photography/london-03.jpg"
-      alt: "A curved historic stone facade beside an Underground entrance in the City of London."
-      width: 600
+      alt: "The clock tower of Big Ben against a blue sky with an airplane flying past its spire in London."
+      width: 533
       height: 800
     - src: "/assets/photography/london-04.jpg"
       alt: "An illuminated Chinatown gate decorated with red lanterns at night in London."
