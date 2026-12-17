@@ -146,16 +146,15 @@ a {
 .quote-attribution a { color: var(--accent); }
 .quote-attribution cite { font-style: normal; }
 
-.intro-copy {
-    line-height: 1.7;
-    -webkit-hyphens: none;
-    hyphens: none;
-}
-
+.intro-copy { line-height: 1.7; }
 .intro-copy p + p { margin-top: 1rem; }
-.intro-copy .keep-word { white-space: nowrap; }
 
 .elsewhere p + p { margin-top: 0.55rem; }
+
+.intro-copy .research-focus {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+}
 
 .intro-profile,
 .intro-copy { min-width: 0; }
