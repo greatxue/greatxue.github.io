@@ -7,8 +7,8 @@
 - title: "Isle of Man"
   src: "/assets/photography/isle-of-man-03.png"
   alt: "Coastal stone ruins with a round tower overlooking the sea on the Isle of Man."
-  width: 680
-  height: 382
+  width: 530
+  height: 380
 
 - title: "London, UK"
   src: "/assets/photography/london-01.jpg"
@@ -67,5 +67,5 @@
 - title: "Montauk, Long Island"
   src: "/assets/photography/montauk-01.jpg"
   alt: "A rocky jetty leads to a small beacon beneath a pastel sky in Montauk."
-  width: 752
+  width: 736
   height: 589
