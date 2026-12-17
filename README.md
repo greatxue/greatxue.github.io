@@ -20,9 +20,9 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 
 ## 论文摘要来源
 
-Beyond Recall 的 `[summary]` 是根据 [arXiv v1](https://arxiv.org/abs/2612.18117v1) 撰写的简要概述，标题和插图链接至 [OpenReview PDF](https://openreview.net/pdf?id=EoTBn0LmQF)。
+Beyond Recall 的 `[abstract]` 直接链接至 [arXiv v1 的原文摘要](https://arxiv.org/html/2612.18117v1#abstract1)，本站不转载该摘要。标题和插图仍链接至 [OpenReview PDF](https://openreview.net/pdf?id=EoTBn0LmQF)。
 
-首页摘要采用下列原文版本，保留原文措辞，仅规范网页空白及资源链接的显示。作者署名和原文链接随论文展示；各摘要保留其原有许可，不改变网站其他内容的许可。
+首页内嵌摘要采用下列原文版本，保留原文措辞，仅规范网页空白及资源链接的显示。作者署名和原文链接随论文展示；各摘要保留其原有许可，不改变网站其他内容的许可。
 
 | 论文 | 原文版本 | 许可 |
 | --- | --- | --- |
