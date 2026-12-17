@@ -35,10 +35,10 @@
   height: 533
 
 - title: "New Haven, CT"
-  src: "/assets/photography/new-haven-01.jpg"
-  alt: "A Gothic stone tower rises above a pedestrian alley in New Haven."
-  width: 1080
-  height: 1920
+  src: "/assets/photography/new-haven-01.png"
+  alt: "An American flag flies over a grassy park framed by downtown New Haven buildings and a clock tower."
+  width: 1350
+  height: 900
 
 - title: "Providence, RI"
   src: "/assets/photography/providence-01.jpg"
