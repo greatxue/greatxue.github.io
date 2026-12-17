@@ -5,10 +5,10 @@
   height: 530
 
 - title: "Isle of Man"
-  src: "/assets/photography/isle-of-man-03.jpg"
-  alt: "An electric tram with its headlight on beside a curved track at night on the Isle of Man."
-  width: 800
-  height: 731
+  src: "/assets/photography/isle-of-man-03.png"
+  alt: "Coastal stone ruins with a round tower overlooking the sea on the Isle of Man."
+  width: 680
+  height: 382
 
 - title: "London, UK"
   src: "/assets/photography/london-01.jpg"
