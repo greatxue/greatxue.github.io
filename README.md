@@ -20,6 +20,8 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 
 ## 论文摘要来源
 
+Beyond Recall 的 `[summary]` 是根据 [arXiv v1](https://arxiv.org/abs/2612.18117v1) 撰写的简要概述，共同一作标注见[项目页](https://beyond-recall.github.io/)。
+
 首页摘要采用下列原文版本，保留原文措辞，仅规范网页空白及资源链接的显示。作者署名和原文链接随论文展示；各摘要保留其原有许可，不改变网站其他内容的许可。
 
 | 论文 | 原文版本 | 许可 |

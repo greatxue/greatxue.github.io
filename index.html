@@ -137,6 +137,29 @@
                         <p>Unified multimodal models (UMMs) integrate image generation and visual understanding, but are existing single-pathway unlearning methods sufficient to suppress target concepts across both? In this work, we study cross-pathway concept unlearning. Our goal is to prevent a model from both generating images of a target concept and identifying it in input images, while preserving other capabilities. To this end, we introduce UUBench, a diagnostic benchmark covering 30 target concepts and 60 semantically related neighboring concepts. Experiments on representative UMMs show that the evaluated single-pathway methods achieve limited joint forgetting: generation-side editors strongly suppress target generation but yield limited forgetting in visual understanding, while understanding-side baselines struggle to achieve substantial forgetting even in their own pathway. Their direct composition also yields limited joint forgetting. We therefore propose UniForget, achieving joint forgetting rates of 80.0% on BAGEL-7B-MoT and 92.7% on Janus-Pro-7B, outperforming representative baselines. Further analysis reveals trade-offs between joint forgetting and capability preservation.</p>
                     </div>
                 </li>
+                <li class="paper" id="beyond-recall">
+                    <div class="paper-heading">
+                        <a class="paper-figure" href="https://openreview.net/pdf?id=EoTBn0LmQF">
+                            <img src="{{ '/assets/publications/beyond-recall.png' | relative_url }}" alt="Beyond Recall benchmark for agent memory across images, videos, and documents." width="1250" height="556" loading="lazy" decoding="async">
+                        </a>
+                        <div class="paper-summary">
+                            <h3><a href="https://openreview.net/pdf?id=EoTBn0LmQF">Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents</a></h3>
+                            <div class="paper-details">
+                                <p class="paper-meta">41st AAAI Conference on Artificial Intelligence (AAAI 2027)</p>
+                                <div class="paper-actions">
+                                    <button class="paper-abstract" type="button" aria-expanded="true" aria-controls="beyond-recall-abstract" hidden><span class="action-bracket">[</span>summary<span class="action-bracket">]</span></button>
+                                    <a href="https://openreview.net/pdf?id=EoTBn0LmQF"><span class="action-bracket">[</span>pdf<span class="action-bracket">]</span></a>
+                                    <a href="https://arxiv.org/abs/2612.18117"><span class="action-bracket">[</span>arxiv<span class="action-bracket">]</span></a>
+                                    <a href="https://beyond-recall.github.io/"><span class="action-bracket">[</span>project<span class="action-bracket">]</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="paper-content" id="beyond-recall-abstract">
+                        <p class="paper-authors"><a href="https://openreview.net/profile?id=~Chenyu_Wang21">Chenyu Wang</a><sup>*</sup>, <a href="https://openreview.net/profile?id=~Junkai_Chen2">Junkai Chen</a><sup>*</sup>, <a href="https://openreview.net/profile?id=~Zhongkai_Xue1">Zhongkai Xue</a>, <a href="https://openreview.net/profile?id=~Zhetao_Guo2">Zhetao Guo</a>, <a href="https://openreview.net/profile?id=~Shu_Wu1">Shu Wu</a></p>
+                        <p>Beyond Recall tests whether agents can use information from images, videos, and documents shared across multiple conversations. Its 11 tasks measure how well agents retrieve evidence, reason across sessions, and manage changing information. Even when systems retrieved all the evidence they needed, they answered only 40.7% of questions correctly on average.</p>
+                    </div>
+                </li>
                 <li class="paper" id="robomemory">
                     <div class="paper-heading">
                         <a class="paper-figure" href="https://arxiv.org/abs/2508.01415">
