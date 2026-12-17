@@ -41,30 +41,8 @@ pendingCodes.forEach((code) => {
 });
 
 const publicationList = document.getElementById('publication-list');
-const publicationViews = Array.from(document.querySelectorAll('[data-publication-view]'))
-    .filter((button) => ['selected', 'full'].includes(button.dataset.publicationView));
 
-if (publicationList && publicationViews.some((button) => button.dataset.publicationView === 'selected')
-    && publicationViews.some((button) => button.dataset.publicationView === 'full')) {
-    const papers = Array.from(publicationList.querySelectorAll('.paper'));
-
-    function setPublicationView(view) {
-        papers.forEach((paper) => {
-            paper.hidden = view !== 'full' && paper.dataset.selected !== 'true';
-            if (!paper.hidden) return;
-
-            abstracts.forEach((abstract) => {
-                if (paper.contains(abstract.panel)) setAbstractExpanded(abstract, false);
-            });
-            pendingCodes.forEach((code) => {
-                if (paper.contains(code.status)) setCodeExpanded(code, false);
-            });
-        });
-        publicationViews.forEach((button) => {
-            button.setAttribute('aria-pressed', String(button.dataset.publicationView === view));
-        });
-    }
-
+if (publicationList) {
     function revealHashTarget() {
         let fragment = window.location.hash.slice(1);
         if (!fragment) return;
@@ -75,12 +53,9 @@ if (publicationList && publicationViews.some((button) => button.dataset.publicat
         }
 
         const target = document.getElementById(fragment);
-        const paper = target && target.closest('.paper');
-        if (!paper || !publicationList.contains(paper)) return;
+        if (!target || !publicationList.contains(target)) return;
 
-        let revealed = paper.hidden;
-        if (paper.dataset.selected !== 'true') setPublicationView('full');
-
+        let revealed = false;
         const targetAbstract = abstracts.find(({ panel }) => panel.contains(target));
         if (targetAbstract && targetAbstract.panel.hidden) {
             abstracts.forEach((abstract) => {
@@ -95,19 +70,10 @@ if (publicationList && publicationViews.some((button) => button.dataset.publicat
         }
 
         if (revealed) {
-            window.requestAnimationFrame(() => {
-                if (!paper.hidden) target.scrollIntoView({ block: 'start' });
-            });
+            window.requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
         }
     }
 
-    publicationViews.forEach((button) => {
-        button.addEventListener('click', () => {
-            setPublicationView(button.dataset.publicationView);
-        });
-    });
-    setPublicationView('selected');
     revealHashTarget();
-    publicationViews.forEach((button) => { button.hidden = false; });
     window.addEventListener('hashchange', revealHashTarget);
 }

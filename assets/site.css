@@ -248,30 +248,6 @@ a {
 
 .archive-link { margin-top: 0.8rem; }
 
-.publications-heading {
-    justify-content: flex-start;
-    gap: 0.35rem 0.8rem;
-}
-
-.publication-filters {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.25rem;
-}
-
-.publication-filters button {
-    padding: 0;
-    border: 0;
-    background: none;
-    color: var(--muted);
-    font: 400 0.875rem/1.6 var(--sans);
-    cursor: pointer;
-}
-
-.publication-filters button[aria-pressed="true"],
-.publication-filters button:hover { color: var(--accent); }
-.publication-filters .action-bracket { color: var(--ink); }
-
 .meta,
 .paper-meta,
 .author-note,
@@ -354,22 +330,6 @@ a {
     height: auto;
     max-height: 8.5rem;
     object-fit: contain;
-}
-
-/* Show the first three complete panels of the 720 × 177 source. */
-.paper-figure.paper-figure-survey {
-    display: block;
-    position: relative;
-    overflow: hidden;
-    aspect-ratio: 535 / 177;
-}
-
-.paper-figure.paper-figure-survey img {
-    position: absolute;
-    inset: 0 auto auto 0;
-    width: calc(100% * 720 / 535);
-    max-width: none;
-    max-height: none;
 }
 
 .paper-figure-stack {

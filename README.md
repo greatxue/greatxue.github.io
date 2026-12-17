@@ -28,7 +28,6 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 | RoboMemory | [arXiv v9](https://arxiv.org/abs/2508.01415v9) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | MJ-VIDEO | [arXiv v3](https://arxiv.org/abs/2502.01719v3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | GraphAbstract | [arXiv v1](https://arxiv.org/abs/2510.24788v1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Political-LLM | [官方项目原文](https://github.com/CS-FSU/political-llm/blob/master/index.html)，与 [arXiv v1](https://arxiv.org/abs/2412.06864v1) 摘要一致 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 ## 标识来源
 

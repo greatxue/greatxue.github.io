@@ -105,15 +105,11 @@
         </section>
 
         <section class="home-section" id="publications" aria-labelledby="publications-title">
-            <div class="section-heading publications-heading">
-                <h2 id="publications-title">Publications</h2>
-                <div class="publication-filters" role="group" aria-label="Publication selection">
-                    <button type="button" data-publication-view="selected" aria-pressed="true" aria-controls="publication-list" hidden><span class="action-bracket">[</span>selected<span class="action-bracket">]</span></button>
-                    <button type="button" data-publication-view="full" aria-pressed="false" aria-controls="publication-list" hidden><span class="action-bracket">[</span>full<span class="action-bracket">]</span></button>
-                </div>
+            <div class="section-heading">
+                <h2 id="publications-title">Selected Publications</h2>
             </div>
             <ul class="paper-list" id="publication-list" role="list">
-                <li class="paper paper--featured" id="uniforget" data-selected="true">
+                <li class="paper paper--featured" id="uniforget">
                     <div class="paper-heading">
                         <a class="paper-figure paper-figure-stack" href="https://arxiv.org/abs/2611.04467">
                             <span class="paper-figure-panel uniforget-diagram">
@@ -141,7 +137,7 @@
                         <p>Unified multimodal models (UMMs) integrate image generation and visual understanding, but are existing single-pathway unlearning methods sufficient to suppress target concepts across both? In this work, we study cross-pathway concept unlearning. Our goal is to prevent a model from both generating images of a target concept and identifying it in input images, while preserving other capabilities. To this end, we introduce UUBench, a diagnostic benchmark covering 30 target concepts and 60 semantically related neighboring concepts. Experiments on representative UMMs show that the evaluated single-pathway methods achieve limited joint forgetting: generation-side editors strongly suppress target generation but yield limited forgetting in visual understanding, while understanding-side baselines struggle to achieve substantial forgetting even in their own pathway. Their direct composition also yields limited joint forgetting. We therefore propose UniForget, achieving joint forgetting rates of 80.0% on BAGEL-7B-MoT and 92.7% on Janus-Pro-7B, outperforming representative baselines. Further analysis reveals trade-offs between joint forgetting and capability preservation.</p>
                     </div>
                 </li>
-                <li class="paper" id="robomemory" data-selected="true">
+                <li class="paper" id="robomemory">
                     <div class="paper-heading">
                         <a class="paper-figure" href="https://arxiv.org/abs/2508.01415">
                             <img src="{{ '/assets/publications/robomemory.webp' | relative_url }}" alt="Brain-inspired memory, planning, and control modules for embodied agents." width="720" height="397" loading="lazy" decoding="async">
@@ -163,28 +159,7 @@
                         <p>Long-horizon embodied tasks require agents to learn, reason, and generalize robustly across complex real-world environments. However, existing approaches often struggle with partial observability, fragmented spatial reasoning, and inefficient integration of heterogeneous memories, limiting their capacity for long-horizon adaptation. To address this, we introduce RoboMemory, a brain-inspired framework that unifies Temporal, Spatial, Semantic, and Episodic memory for efficient long-horizon planning and interactive learning. Its core innovations are a comprehensive memory system designed for embodied tasks, and a dynamic spatial knowledge graph for scalable, consistent memory updates. Extensive experiments on EmbodiedBench show that RoboMemory improves the average success rate of Qwen2.5-VL-72B-Ins by 26.5 percentage points and achieves performance comparable to strong closed-source VLM agents. Real-world trials further suggest RoboMemory's potential for interactive environmental learning by reusing accumulated experience across repeated task attempts. These results demonstrate RoboMemory as a scalable memory-augmented framework for embodied agents, improving long-horizon planning and cumulative learning in complex interactive environments.</p>
                     </div>
                 </li>
-                <li class="paper" id="vision-graphs-survey">
-                    <div class="paper-heading">
-                        <a class="paper-figure paper-figure-survey" href="https://arxiv.org/abs/2609.03816">
-                            <img src="{{ '/assets/publications/vision-graphs-survey.webp' | relative_url }}" alt="Three panels showing graph reasoning, graph learning, and scientific graph reasoning." width="720" height="177" loading="lazy" decoding="async">
-                        </a>
-                        <div class="paper-summary">
-                            <h3><a href="https://arxiv.org/abs/2609.03816">When Vision Meets Graphs: A Survey on Graph Reasoning and Learning</a></h3>
-                            <div class="paper-details">
-                                <p class="paper-meta">35th International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026)</p>
-                                <div class="paper-actions">
-                                    <button class="paper-abstract" type="button" aria-expanded="true" aria-controls="vision-graphs-survey-abstract" hidden><span class="action-bracket">[</span>abstract<span class="action-bracket">]</span></button>
-                                    <a href="https://arxiv.org/abs/2609.03816"><span class="action-bracket">[</span>arxiv<span class="action-bracket">]</span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="paper-content" id="vision-graphs-survey-abstract">
-                        <p class="paper-authors">Xinjian Zhao, Wei Pang, Zhixuan Yu, Xiangru Jian, Xiaozhuang Song, Yaoyao Xu, <span class="author-self">Zhongkai Xue</span>, Dingshuo Chen, Shu Wu, Philip Torr, Tianshu Yu</p>
-                        <p>Graphs are a fundamental data structure underlying many problems in the natural and social sciences. Over the past decade, Graph Neural Networks (GNNs) have dominated graph machine learning, supported by solid theoretical foundations. Yet scientists often understand graph structure through vision: chemists read molecular diagrams and social scientists inspect network visualizations. Despite decades of work on graph visualization, most graph learning pipelines still treat graphs purely as symbolic structures, rarely leveraging the visual form of graphs. We argue that this gap deserves renewed attention in the era of powerful vision and vision-language models. This survey provides a first systematic overview of the emerging area we term vision meets graphs, which treats visual depictions of graphs as first-class inputs for reasoning and learning. We organize existing work into three threads. Vision for Graph Reasoning studies how models can use visual depictions of graphs to understand structure and carry out multi-step reasoning. Vision for Graph Learning explores how visual features can complement or augment graph encoders beyond known limitations of message passing. Scientific Graphs examines domains where standardized depiction conventions support both reasoning and learning. Our goal is to clarify what current methods can and cannot do, and to outline a path toward foundation models that perceive and reason about graphs as scientists do.</p>
-                    </div>
-                </li>
-                <li class="paper" id="mj-video" data-selected="true">
+                <li class="paper" id="mj-video">
                     <div class="paper-heading">
                         <a class="paper-figure" href="https://arxiv.org/abs/2502.01719">
                             <img src="{{ '/assets/publications/mj-video.thumb.webp' | relative_url }}" alt="MJ-VIDEO overview of five dimensions of video preference evaluation." width="720" height="459" loading="lazy" decoding="async">
@@ -207,7 +182,7 @@
                         <p>Recent advancements in video generation have significantly improved the ability to synthesize videos from text instructions. However, existing models still struggle with key challenges such as instruction misalignment, content hallucination, safety concerns, and bias. Addressing these limitations, we introduce MJ-BENCH-VIDEO, a large-scale video preference benchmark designed to evaluate video generation across five critical aspects: Alignment, Safety, Fineness, Coherence &amp; Consistency, and Bias &amp; Fairness. This benchmark incorporates 28 fine-grained criteria to provide a comprehensive evaluation of video preference. Building upon this dataset, we propose MJ-VIDEO, a Mixture-of-Experts (MoE)-based video reward model designed to deliver fine-grained reward. MJ-VIDEO can dynamically select relevant experts to accurately judge the preference based on the input text-video pair. This architecture enables more precise and adaptable preference judgments. Through extensive benchmarking on MJ-BENCH-VIDEO, we analyze the limitations of existing video reward models and demonstrate the superior performance of MJ-VIDEO in video preference assessment, achieving 17.58% and 15.87% improvements in overall and fine-grained preference judgments, respectively. Additionally, introducing MJ-VIDEO for preference tuning in video generation enhances the alignment performance. All our code, data, and models are available at <a href="https://aiming-lab.github.io/MJ-VIDEO.github.io/">https://aiming-lab.github.io/MJ-VIDEO.github.io/</a>.</p>
                     </div>
                 </li>
-                <li class="paper paper--featured" id="vision-models-for-graphs" data-selected="true">
+                <li class="paper paper--featured" id="vision-models-for-graphs">
                     <div class="paper-heading">
                         <a class="paper-figure" href="https://www.arxiv.org/abs/2510.24788">
                             <img src="{{ '/assets/publications/graph-structure.webp' | relative_url }}" alt="Graph neural-network explanations and vision-model activation maps for three protein graphs." width="720" height="399" loading="lazy" decoding="async">
@@ -227,28 +202,6 @@
                     <div class="paper-content" id="vision-models-for-graphs-abstract">
                         <p class="paper-authors">Xinjian Zhao<sup>*</sup>, Wei Pang<sup>*</sup>, <span class="author-self">Zhongkai Xue<sup>*</sup></span>, Xiangru Jian<sup>*</sup>, Lei Zhang, Yaoyao Xu, Xiaozhuang Song, Shu Wu, Tianshu Yu</p>
                         <p>Graph Neural Networks operate through bottom-up message-passing, fundamentally differing from human visual perception, which intuitively captures global structures first. We investigate the underappreciated potential of vision models for graph understanding, finding they achieve performance comparable to GNNs on established benchmarks while exhibiting distinctly different learning patterns. These divergent behaviors, combined with limitations of existing benchmarks that conflate domain features with topological understanding, motivate our introduction of GraphAbstract. This benchmark evaluates models' ability to perceive global graph properties as humans do: recognizing organizational archetypes, detecting symmetry, sensing connectivity strength, and identifying critical elements. Our results reveal that vision models significantly outperform GNNs on tasks requiring holistic structural understanding and maintain generalizability across varying graph scales, while GNNs struggle with global pattern abstraction and degrade with increasing graph size. This work demonstrates that vision models possess remarkable yet underutilized capabilities for graph structural understanding, particularly for problems requiring global topological awareness and scale-invariant reasoning. These findings open new avenues to leverage this underappreciated potential for developing more effective graph foundation models for tasks dominated by holistic pattern recognition.</p>
-                    </div>
-                </li>
-                <li class="paper" id="political-llm">
-                    <div class="paper-heading">
-                        <a class="paper-figure" href="https://arxiv.org/abs/2412.06864">
-                            <img src="{{ '/assets/publications/political-llm.webp' | relative_url }}" alt="Political-LLM illustration comparing manual political science research with assistance from a large language model." width="720" height="386" loading="lazy" decoding="async">
-                        </a>
-                        <div class="paper-summary">
-                            <h3><a href="https://arxiv.org/abs/2412.06864">Political-LLM: Large Language Models in Political Science</a></h3>
-                            <div class="paper-details">
-                                <p class="paper-meta">arXiv (2024)</p>
-                                <div class="paper-actions">
-                                    <button class="paper-abstract" type="button" aria-expanded="true" aria-controls="political-llm-abstract" hidden><span class="action-bracket">[</span>abstract<span class="action-bracket">]</span></button>
-                                    <a href="https://arxiv.org/abs/2412.06864"><span class="action-bracket">[</span>arxiv<span class="action-bracket">]</span></a>
-                                    <a href="https://political-llm.org/"><span class="action-bracket">[</span>project<span class="action-bracket">]</span></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="paper-content" id="political-llm-abstract">
-                        <p class="paper-authors">Lincan Li, Jiaqi Li, Catherine Chen, Fred Gui, Hongjia Yang, Chenxiao Yu, Zhengguang Wang, Jianing Cai, Junlong Aaron Zhou, Bolin Shen, Alex Qian, Weixin Chen, <span class="author-self">Zhongkai Xue</span>, Lichao Sun, Lifang He, Hanjie Chen, Kaize Ding, Zijian Du, Fangzhou Mu, Jiaxin Pei, Jieyu Zhao, Swabha Swayamdipta, Willie Neiswanger, Hua Wei, Xiyang Hu, Shixiang Zhu, Tianlong Chen, Yingzhou Lu, Yang Shi, Lianhui Qin, Tianfan Fu, Zhengzhong Tu, Yuzhe Yang, Jaemin Yoo, Jiaheng Zhang, Ryan Rossi, Liang Zhan, Liang Zhao, Emilio Ferrara, Yan Liu, Furong Huang, Xiangliang Zhang, Lawrence Rothenberg, Shuiwang Ji, Philip S. Yu, Yue Zhao, Yushun Dong</p>
-                        <p>In recent years, large language models (LLMs) have been widely adopted in political science tasks such as election prediction, sentiment analysis, policy impact assessment, and misinformation detection. Meanwhile, the need to systematically understand how LLMs can further revolutionize the field also becomes urgent. In this work, we--a multidisciplinary team of researchers spanning computer science and political science--present the first principled framework termed Political-LLM to advance the comprehensive understanding of integrating LLMs into computational political science. Specifically, we first introduce a fundamental taxonomy classifying the existing explorations into two perspectives: political science and computational methodologies. In particular, from the political science perspective, we highlight the role of LLMs in automating predictive and generative tasks, simulating behavior dynamics, and improving causal inference through tools like counterfactual generation; from a computational perspective, we introduce advancements in data preparation, fine-tuning, and evaluation methods for LLMs that are tailored to political contexts. We identify key challenges and future directions, emphasizing the development of domain-specific datasets, addressing issues of bias and fairness, incorporating human expertise, and redefining evaluation criteria to align with the unique requirements of computational political science. Political-LLM seeks to serve as a guidebook for researchers to foster an informed, ethical, and impactful use of Artificial Intelligence in political science. Our online resource is available at: <a href="http://political-llm.org/">http://political-llm.org/</a>.</p>
                     </div>
                 </li>
             </ul>
