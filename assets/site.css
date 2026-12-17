@@ -484,8 +484,6 @@ summary {
 
 .news-list .news--conference .news-paper-link {
     color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
 }
 
 .news-list .institution-logo {
