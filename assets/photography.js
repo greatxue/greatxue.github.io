@@ -1,6 +1,5 @@
 (() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const galleries = new Map();
 
     function setupGallery(gallery) {
         const track = gallery.querySelector('.photo-track');
@@ -80,51 +79,7 @@
         track.addEventListener('load', refresh, true);
         document.fonts?.ready.then(refresh);
         updateControls();
-        return refresh;
     }
 
-    document.querySelectorAll('[data-photo-gallery]').forEach((gallery) => {
-        galleries.set(gallery, setupGallery(gallery));
-    });
-
-    document.querySelectorAll('[data-photo-album]').forEach((trigger) => {
-        const dialog = document.getElementById(trigger.dataset.photoAlbum);
-        if (!dialog) return;
-
-        const track = dialog.querySelector('.photo-track');
-        let previousOverflow = '';
-        let startedOutside = false;
-
-        function outsideDialog(event) {
-            const rect = dialog.getBoundingClientRect();
-            return event.target === dialog && (
-                event.clientX < rect.left || event.clientX > rect.right ||
-                event.clientY < rect.top || event.clientY > rect.bottom
-            );
-        }
-
-        trigger.addEventListener('click', () => {
-            if (dialog.open) return;
-            previousOverflow = document.documentElement.style.overflow;
-            dialog.showModal();
-            document.documentElement.style.overflow = 'hidden';
-            requestAnimationFrame(() => {
-                if (!dialog.open) return;
-                galleries.get(dialog.querySelector('[data-photo-gallery]'))();
-                track.focus({ preventScroll: true });
-            });
-        });
-
-        dialog.querySelector('[data-album-close]').addEventListener('click', () => dialog.close());
-        dialog.addEventListener('pointerdown', (event) => { startedOutside = outsideDialog(event); });
-        dialog.addEventListener('pointercancel', () => { startedOutside = false; });
-        dialog.addEventListener('click', (event) => {
-            if (startedOutside && outsideDialog(event)) dialog.close();
-            startedOutside = false;
-        });
-        dialog.addEventListener('close', () => {
-            document.documentElement.style.overflow = previousOverflow;
-            trigger.focus({ preventScroll: true });
-        });
-    });
+    document.querySelectorAll('[data-photo-gallery]').forEach(setupGallery);
 })();
