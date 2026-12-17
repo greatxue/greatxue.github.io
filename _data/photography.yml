@@ -8,9 +8,45 @@
       alt: "An outdoor market with green canopies and bicycles in Oxford."
       width: 800
       height: 557
+    - src: "/assets/photography/oxford-03.jpg"
+      alt: "Pedestrians at an Oxford intersection beside a curved building under scaffolding."
+      width: 800
+      height: 530
+    - src: "/assets/photography/oxford-04.jpg"
+      alt: "A green double-decker bus passing the Westgate entrance on a rainy day in Oxford."
+      width: 800
+      height: 535
+    - src: "/assets/photography/oxford-05.jpg"
+      alt: "A path leading to the arched entrance of the domed Radcliffe Camera in Oxford."
+      width: 600
+      height: 800
+    - src: "/assets/photography/oxford-06.jpg"
+      alt: "Blue and purple graffiti on brick walls beside a stairwell in Oxford."
+      width: 800
+      height: 530
+    - src: "/assets/photography/oxford-07.jpg"
+      alt: "Pedestrians passing the arched stone entrance of an HSBC branch in Oxford."
+      width: 800
+      height: 530
+    - src: "/assets/photography/oxford-08.jpg"
+      alt: "Oxford's Bridge of Sighs spanning a quiet street between stone buildings."
+      width: 800
+      height: 533
 
 - title: "Isle of Man"
   photos:
+    - src: "/assets/photography/isle-of-man-03.jpg"
+      alt: "An electric tram with its headlight on beside a curved track at night on the Isle of Man."
+      width: 800
+      height: 731
+    - src: "/assets/photography/isle-of-man-04.jpg"
+      alt: "The red Laxey Wheel beside a row of white stone arches on the Isle of Man."
+      width: 800
+      height: 651
+    - src: "/assets/photography/isle-of-man-05.jpg"
+      alt: "A brown horse and its handlers seen from a horse-drawn tram in Douglas on the Isle of Man."
+      width: 800
+      height: 450
     - src: "/assets/photography/isle-of-man-01.jpg"
       alt: "A white gateway with the three-legged emblem beside stone walls on the Isle of Man."
       width: 800
