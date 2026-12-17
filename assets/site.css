@@ -673,14 +673,8 @@ summary {
 }
 
 .photo-card {
-    display: block;
     margin: 0;
     width: min-content;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: var(--ink);
-    font: inherit;
     text-align: left;
 }
 
@@ -701,59 +695,8 @@ summary {
 }
 
 .photo-label {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 0.15rem 0.6rem;
     margin-top: 0.55rem;
     font-size: 0.95rem;
-}
-
-.photo-album-cover { cursor: pointer; }
-.photo-album-cover:hover .photo-label { color: var(--accent); }
-
-.photo-album {
-    box-sizing: border-box;
-    width: min(54rem, calc(100% - 2rem));
-    max-height: calc(100svh - 2rem);
-    margin: auto;
-    padding: clamp(1rem, 3vw, 1.5rem);
-    border: 1px solid var(--line);
-    background: var(--paper);
-    color: var(--ink);
-    font: inherit;
-    text-align: left;
-}
-
-.photo-album::backdrop { background: rgb(41 38 34 / 28%); }
-
-.photo-album-heading {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-    margin-bottom: 0.8rem;
-}
-
-.photo-album-heading h3 {
-    flex: 1;
-    font-size: 1.075rem;
-    font-weight: 400;
-}
-
-.photo-album-heading .gallery-controls { margin: 0; }
-
-.photo-album-close {
-    padding: 0.35rem 0;
-    border: 0;
-    background: none;
-    color: var(--accent);
-    font: 400 0.875rem/1.5 var(--sans);
-    cursor: pointer;
-}
-
-.photo-album .photo-frame {
-    max-width: calc(100vw - 5.5rem);
 }
 
 /* Writing index and articles */

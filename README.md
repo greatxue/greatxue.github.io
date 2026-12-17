@@ -6,22 +6,17 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 
 ## 放摄影作品
 
-将网页用的小图放进 `assets/photography/`，然后编辑 `_data/photography.yml`，按地点组织相簿。原片另外保存，网站仅使用缩小后的图片。
+每个地点只展示一张照片。将长边为 800 像素的网页图片放进 `assets/photography/`，原片另存。按展示顺序在 `_data/photography.yml` 中填写地点、图片路径、画面描述和实际像素尺寸：
 
 ```yaml
 - title: "Oxford, UK"
-  photos:
-    - src: "/assets/photography/oxford-01.jpg"
-      alt: "简短描述照片中的画面"
-      width: 800
-      height: 530
+  src: "/assets/photography/oxford-01.jpg"
+  alt: "A red traffic light and pedestrians at an Oxford street crossing."
+  width: 800
+  height: 530
 ```
 
-每个相簿的第一张照片作为首页封面。点击封面或地点名称，会打开相簿，按 `photos` 的顺序横向浏览；支持触控板、触屏、左右按钮和键盘方向键。按 Escape、点击 `[close]` 或弹窗外侧即可关闭。
-
-`width` 和 `height` 填网页图片的实际像素尺寸，图片按原比例完整展示。相簿内仅展示小图，不提供单张放大。新增地点时，在清单中追加一个包含 `title` 和 `photos` 的条目即可。
-
-所有相片均使用长边 800 像素的网页版本，并延迟加载。
+首页图片按原比例展示并延迟加载。照片和地点名称不可点击，可用触控板、触屏、左右按钮或聚焦照片列表后按方向键横向浏览。
 
 ## 论文摘要来源
 
