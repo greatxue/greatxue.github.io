@@ -679,19 +679,11 @@ summary {
 }
 
 .photo-frame {
-    --photo-height: clamp(11rem, 26vw, 14rem);
     display: block;
-    width: calc(var(--photo-height) * var(--photo-ratio));
+    width: auto;
+    height: auto;
     max-width: 78vw;
-    aspect-ratio: var(--photo-ratio);
-    background: #f1f1ef;
-}
-
-.photo-frame img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+    max-height: clamp(11rem, 26vw, 14rem);
 }
 
 .photo-label {

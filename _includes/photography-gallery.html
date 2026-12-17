@@ -9,19 +9,17 @@
             </div>
         </div>
         <ul class="photo-track" id="photography-track" role="list" aria-label="Photos by location" tabindex="0">
+            {% assign photo_version = site.time | date: '%s' %}
             {% for photo in site.data.photography %}
             {% assign photo_width = photo.width | default: 800 %}
             {% assign photo_height = photo.height | default: 530 %}
-            {% assign photo_ratio = photo_width | times: 1.0 | divided_by: photo_height %}
             {% assign photo_src = photo.src %}
             {% unless photo_src contains '://' or photo_src contains '//' %}
-                {% assign photo_src = photo_src | relative_url %}
+                {% assign photo_src = photo_src | relative_url | append: '?v=' | append: photo_version %}
             {% endunless %}
             <li class="photo-item">
                 <figure class="photo-card">
-                    <span class="photo-frame" style="--photo-ratio: {{ photo_ratio }}">
-                        <img src="{{ photo_src | escape }}" alt="{{ photo.alt | default: photo.title | escape }}" width="{{ photo_width }}" height="{{ photo_height }}" loading="lazy" decoding="async">
-                    </span>
+                    <img class="photo-frame" src="{{ photo_src | escape }}" alt="{{ photo.alt | default: photo.title | escape }}" width="{{ photo_width }}" height="{{ photo_height }}" loading="lazy" decoding="async">
                     <figcaption class="photo-label">{{ photo.title | escape }}</figcaption>
                 </figure>
             </li>

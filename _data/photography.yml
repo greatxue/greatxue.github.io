@@ -1,20 +1,38 @@
-- title: "Oxford, UK"
-  src: "/assets/photography/oxford-01.jpg"
-  alt: "A red traffic light and pedestrians at an Oxford street crossing."
+- title: "Los Angeles, CA"
+  src: "/assets/photography/los-angeles-01.jpg"
+  alt: "Two cyclists riding down a palm-lined street toward the beach in Los Angeles."
   width: 800
-  height: 530
+  height: 601
 
-- title: "Isle of Man"
-  src: "/assets/photography/isle-of-man-03.png"
-  alt: "Coastal stone ruins with a round tower overlooking the sea on the Isle of Man."
-  width: 530
-  height: 380
+- title: "San Diego, CA"
+  src: "/assets/photography/san-diego-01.jpg"
+  alt: "Silhouetted palm trees and a pedestrian crossing sign at dusk in San Diego."
+  width: 800
+  height: 534
 
-- title: "London, UK"
-  src: "/assets/photography/london-01.jpg"
-  alt: "Illuminated angel lights suspended over Regent Street at night in London."
+- title: "Montauk, Long Island"
+  src: "/assets/photography/montauk-01.jpg"
+  alt: "A rocky jetty leads to a small beacon beneath a pastel sky in Montauk."
+  width: 736
+  height: 589
+
+- title: "Providence, RI"
+  src: "/assets/photography/providence-01.jpg"
+  alt: "A curved walkway and green lawn in front of a stone university hall in Providence, Rhode Island."
   width: 800
   height: 600
+
+- title: "New Haven, CT"
+  src: "/assets/photography/new-haven-01.png"
+  alt: "An American flag flies over a grassy park framed by downtown New Haven buildings and a clock tower."
+  width: 1350
+  height: 900
+
+- title: "Edinburgh, UK"
+  src: "/assets/photography/edinburgh-01.jpg"
+  alt: "The Edinburgh skyline with the Balmoral Hotel clock tower flying the Scottish flag, Edinburgh Castle on the hilltop behind it, and gothic spires over the Old Town."
+  width: 800
+  height: 533
 
 - title: "Belfast, UK"
   src: "/assets/photography/belfast-01.jpg"
@@ -28,44 +46,26 @@
   width: 800
   height: 600
 
-- title: "Edinburgh, UK"
-  src: "/assets/photography/edinburgh-01.jpg"
-  alt: "The Edinburgh skyline with the Balmoral Hotel clock tower flying the Scottish flag, Edinburgh Castle on the hilltop behind it, and gothic spires over the Old Town."
-  width: 800
-  height: 533
+- title: "Isle of Man"
+  src: "/assets/photography/isle-of-man-03.png"
+  alt: "Coastal stone ruins with a round tower overlooking the sea on the Isle of Man."
+  width: 530
+  height: 380
 
-- title: "New Haven, CT"
-  src: "/assets/photography/new-haven-01.png"
-  alt: "An American flag flies over a grassy park framed by downtown New Haven buildings and a clock tower."
-  width: 1350
-  height: 900
-
-- title: "Providence, RI"
-  src: "/assets/photography/providence-01.jpg"
-  alt: "A curved walkway and green lawn in front of a stone university hall in Providence, Rhode Island."
+- title: "London, UK"
+  src: "/assets/photography/london-01.jpg"
+  alt: "Illuminated angel lights suspended over Regent Street at night in London."
   width: 800
   height: 600
 
-- title: "Los Angeles, CA"
-  src: "/assets/photography/los-angeles-01.jpg"
-  alt: "Two cyclists riding down a palm-lined street toward the beach in Los Angeles."
+- title: "Oxford, UK"
+  src: "/assets/photography/oxford-01.jpg"
+  alt: "A red traffic light and pedestrians at an Oxford street crossing."
   width: 800
-  height: 601
-
-- title: "San Diego, CA"
-  src: "/assets/photography/san-diego-01.jpg"
-  alt: "Silhouetted palm trees and a pedestrian crossing sign at dusk in San Diego."
-  width: 800
-  height: 534
+  height: 530
 
 - title: "Hong Kong"
   src: "/assets/photography/hong-kong-01.jpg"
   alt: "Pedestrians walking past a pharmacy sign and a double-decker bus on a busy Hong Kong street."
   width: 800
   height: 534
-
-- title: "Montauk, Long Island"
-  src: "/assets/photography/montauk-01.jpg"
-  alt: "A rocky jetty leads to a small beacon beneath a pastel sky in Montauk."
-  width: 736
-  height: 589
