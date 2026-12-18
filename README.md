@@ -20,13 +20,12 @@ Notes 栏目及 `/blog/` 归档页已移除。原有文章清单 `_data/writing.
 
 ## 论文摘要来源
 
-Beyond Recall 的 `[abstract]` 直接链接至 [arXiv v1 的原文摘要](https://arxiv.org/html/2612.18117v1#abstract1)，本站不转载该摘要。标题和插图仍链接至 [OpenReview PDF](https://openreview.net/pdf?id=EoTBn0LmQF)。
-
-首页内嵌摘要采用下列原文版本，保留原文措辞，仅规范网页空白及资源链接的显示。作者署名和原文链接随论文展示；各摘要保留其原有许可，不改变网站其他内容的许可。
+首页内嵌摘要采用下列原文版本，保留原文措辞，仅规范网页空白及资源链接的显示。作者署名和原文链接随论文展示；各摘要保留其原有许可，不改变网站其他内容的许可。Beyond Recall 的标题和插图仍链接至 [OpenReview PDF](https://openreview.net/pdf?id=EoTBn0LmQF)。
 
 | 论文 | 原文版本 | 许可 |
 | --- | --- | --- |
 | UniForget | [arXiv v1](https://arxiv.org/abs/2611.04467v1) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| Beyond Recall | [arXiv v1](https://arxiv.org/abs/2612.18117v1) | [arXiv non-exclusive](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)（作者保留版权） |
 | RoboMemory | [arXiv v9](https://arxiv.org/abs/2508.01415v9) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | MJ-VIDEO | [arXiv v3](https://arxiv.org/abs/2502.01719v3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | GraphAbstract | [arXiv v1](https://arxiv.org/abs/2510.24788v1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |

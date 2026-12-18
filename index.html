@@ -143,15 +143,16 @@
                             <div class="paper-details">
                                 <p class="paper-meta">41st AAAI Conference on Artificial Intelligence (AAAI 2027)</p>
                                 <div class="paper-actions">
-                                    <a href="https://arxiv.org/html/2612.18117v1#abstract1"><span class="action-bracket">[</span>abstract<span class="action-bracket">]</span></a>
+                                    <button class="paper-abstract" type="button" aria-expanded="true" aria-controls="beyond-recall-abstract" hidden><span class="action-bracket">[</span>abstract<span class="action-bracket">]</span></button>
                                     <a href="https://arxiv.org/abs/2612.18117"><span class="action-bracket">[</span>arxiv<span class="action-bracket">]</span></a>
                                     <a href="https://beyond-recall.github.io/"><span class="action-bracket">[</span>project<span class="action-bracket">]</span></a>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    <div class="paper-content">
-                        <p class="paper-authors">Chenyu Wang<sup>*</sup>, Junkai Chen<sup>*</sup>, Zhongkai Xue, Zhetao Guo, Shu Wu</p>
+                    <div class="paper-content" id="beyond-recall-abstract">
+                        <p class="paper-authors">Chenyu Wang<sup>*</sup>, Junkai Chen<sup>*</sup>, <span class="author-self">Zhongkai Xue</span>, Zhetao Guo, Shu Wu</p>
+                        <p>Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions require task-relevant multimodal evidence, reducing the chance of answering them from text alone. We construct the benchmark through a human-in-the-loop pipeline. Human experts create evidence, distractors, questions, and answers from real-world multimodal materials, while language models summarize topics and adapt context from open-source datasets into multi-session conversations. Human reviewers then check the resulting examples for evidence grounding, consistency, ambiguity, and answer leakage. Beyond Recall contains 1,163 long-term conversation trajectories, 1,269 question-answer pairs, and 23,775 timestamped sessions. We evaluate agent-memory frameworks, retrieval-augmented pipelines, and full-context baselines under a unified protocol. Performance varies greatly across memory abilities, and no single method performs best on all tasks. Across the evaluated retrieval and memory systems, complete evidence access averages 70.0%, yet average answer accuracy on these cases is only 40.7%. Together with our error analysis, this gap shows that current systems still struggle to use multimodal evidence effectively and combine information across sessions.</p>
                     </div>
                 </li>
                 <li class="paper" id="robomemory">
