@@ -25,14 +25,14 @@ body {
     background: var(--paper);
     color: var(--ink);
     font: 400 1.125rem/1.56 var(--serif);
-    text-align: justify;
-    -webkit-hyphens: auto;
-    hyphens: auto;
+    text-align: left;
+    -webkit-hyphens: none;
+    hyphens: none;
 }
 
 body.home-page {
     box-sizing: border-box;
-    max-width: 65rem;
+    max-width: 67rem;
 }
 
 h1, h2, h3, p { margin: 0; }
@@ -150,11 +150,6 @@ a {
 .intro-copy p + p { margin-top: 1rem; }
 
 .elsewhere p + p { margin-top: 0.55rem; }
-
-.intro-copy .research-focus {
-    -webkit-hyphens: auto;
-    hyphens: auto;
-}
 
 .intro-profile,
 .intro-copy { min-width: 0; }
